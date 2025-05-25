@@ -1,0 +1,47 @@
+{
+    "seg1": {
+        "xaxis_markers": [[2, 4], [1, 4], [2, 4], [2, 3]],
+        "yaxis_markers": [[3, 4], [3, 4], [1, 2], [1, 2]],
+        "position": [[-1, -1], [-1, 0], [1, 1], [1, 0]],
+        "imu_rigid": "9F",
+        "marker_closest_to_rigid_imu": 4,
+        "imu_flex": "B8",
+        "rename": "seg1"
+    },
+    "seg2": {
+        "xaxis_markers": [[1, 3], [1, 3], [3, 4]],
+        "yaxis_markers": [[2, 3], [1, 4], [2, 3]],
+        "position": [[-2, 0], [1, -1], [1, 0], [-1, 1]],
+        "imu_rigid": "A3",
+        "marker_closest_to_rigid_imu": 3,
+        "imu_flex": "84",
+        "rename": "seg3"
+    },
+    "seg3": {
+        "xaxis_markers": [[2, 3], [1, 3], [2, 3]],
+        "yaxis_markers": [[1, 3], [3, 4], [3, 4]],
+        "position": [[-0.5, 1], [-1, 0], [1, 0], [1, -1]],
+        "imu_rigid": "A0",
+        "marker_closest_to_rigid_imu": 3,
+        "imu_flex": "A2",
+        "rename": "seg4"
+    },
+    "seg4": {
+        "xaxis_markers": [[4, 2], [1, 2], [4, 3], [4, 2]],
+        "yaxis_markers": [[1, 4], [2, 3], [1, 4], [2, 3]],
+        "position": [[-1, -1], [1, 0], [1, -0.5], [-1, 0]],
+        "imu_rigid": "A4",
+        "marker_closest_to_rigid_imu": 2,
+        "imu_flex": "9B",
+        "rename": "seg5"
+    },
+    "seg5": {
+        "xaxis_markers": [[2, 4], [1, 4], [2, 4], [1, 3]],
+        "yaxis_markers": [[3, 4], [3, 4], [1, 2], [1, 2]],
+        "position": [[-1, -1], [-1, 0], [1, -2], [1, 0]],
+        "imu_rigid": "99",
+        "marker_closest_to_rigid_imu": 4,
+        "imu_flex": "85",
+        "rename": "seg2"
+    }
+}

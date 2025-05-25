@@ -1,0 +1,19 @@
+- 8x Ruthex M3 Heat Set Insert for Joint 1D
+- 6x M3x6 DIN912 for Joint 1D
+- 2x M3x10 DIN912 for Joint 1D
+
+- 8x Ruthex M3 Heat Set Insert for Joint 2D
+- 6x M3x6 DIN912 for Joint 2D
+- 4x M3x10 DIN912 for Joint 2D
+
+- 8x Ruthex M3 Heat Set Insert for Joint 3D
+- 6x M3x6 DIN912 for Joint 3D
+- 4x M3x10 DIN912 for Joint 3D
+- 2x 10x4x3 Bearing for Joint 3D
+- 2x M3x12 DIN912 for Joint 3D
+
+- 2x Ruthex M3 Heat Set Insert for Marker Holder
+- 2x M3x6 DIN912 for Joint 3D
+
+- 2x Ruthex M3 Heat Set Insert for XSENS Awinda Holder
+- 2x M3x6 DIN912 for XSENS Awinda Holder
